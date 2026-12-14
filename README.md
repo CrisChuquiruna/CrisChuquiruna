@@ -3,7 +3,7 @@
 **Desarrollador** · `Python` · `JavaScript` · `React` · `Node.js`  
 Web · Automatización & Scraping · **AI-Assisted Workflow**
 
-Desarrollo aplicaciones web, de escritorio y scripts de automatización enfocados en resolver problemas reales. Actualmente también doy clases de programación y creación de videojuegos con **Lua** en Roblox Studio, y trabajo con flujos asistidos por IA manteniendo revisión y criterio técnico sobre el código.
+Desarrollo aplicaciones web, de escritorio y scripts de automatización enfocados en resolver problemas reales. Actualmente también doy clases de programación y creación de videojuegos con **Lua** en Roblox Studio y **GDScript** en Godot, y trabajo con flujos asistidos por IA manteniendo revisión y criterio técnico sobre el código.
 
 ---
 
