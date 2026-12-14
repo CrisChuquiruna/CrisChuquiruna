@@ -38,5 +38,5 @@ Desarrollo aplicaciones web, de escritorio y scripts de automatización enfocado
 
 ### 📫 Contacto
 
-- 💼 **LinkedIn:** [linkedin.com/in/[tu-linkedin]](https://www.linkedin.com/in/[tu-linkedin])
-- 📧 **Email:** [tu-email@ejemplo.com]
+- 💼 **LinkedIn:** [linkedin.com/in/[tu-linkedin]](https://www.linkedin.com/in/crischuquiruna/)
+- 📧 **Email:** [cris.chuquiruna@gmail.com]
