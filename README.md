@@ -9,7 +9,7 @@ Desarrollo aplicaciones web, de escritorio y scripts de automatización enfocado
 
 ### 🚀 Proyectos destacados
 
-- **[Screen Notes](httphttps://github.com/CrisChuquiruna/ScreenNotes)** — Aplicación de escritorio desarrollada con **Tauri** y tecnologías web.
+- **[Screen Notes](https://github.com/CrisChuquiruna/ScreenNotes)** — Aplicación de escritorio desarrollada con **Tauri** y tecnologías web.
 - **[Buscador de Alquileres](https://github.com/CrisChuquiruna/alquiler-scraping-laplata-)** — Herramienta en **Python** para automatizar la búsqueda, extracción (*web scraping*) y filtrado de publicaciones.
 
 ---
